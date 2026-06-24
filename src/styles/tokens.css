@@ -1,0 +1,27 @@
+:root {
+  /* Colors */
+  --bg-color: #0A0A0A;
+  --surface-color: #111111;
+  --surface-elevated: #1A1A1A;
+  --border-color: #2A2A2A;
+  --text-primary: #F0F0F0;
+  --text-secondary: #888888;
+  --accent-white: #FFFFFF;
+  --accent-glow: rgba(255, 255, 255, 0.04);
+  --accent-glow-strong: rgba(255, 255, 255, 0.08);
+
+  /* Status Colors */
+  --status-critical: #FF3B3B;
+  --status-pending: #FF9500;
+  --status-resolved: #00C853;
+
+  /* Fonts */
+  --font-display: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  /* Grid & Layout */
+  --gutter: 24px;
+  --max-width: 1200px;
+  --transition-speed: 300ms;
+}

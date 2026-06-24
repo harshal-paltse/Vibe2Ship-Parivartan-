@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#0A0A0A" />
+    <title>Parivartan — Hyperlocal Civic Action</title>
+    <meta name="description" content="Report local issues, verify civic hazards, and track municipal resolution in real-time." />
+    
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="Parivartan — Hyperlocal Civic Action" />
+    <meta property="og:description" content="Report local issues, verify civic hazards, and track municipal resolution in real-time." />
+    <meta property="og:type" content="website" />
+    <meta property="og:theme-color" content="#0A0A0A" />
+
+    <!-- Web App Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+  </head>
+  <body class="graph-bg">
+    
+    <!-- Main App Layout Wrapper -->
+    <div id="layout-container">
+      
+      <!-- Top Navigation Header (Desktop / Tablet) -->
+      <header class="app-header">
+        <div class="header-inner">
+          <a href="/" class="brand" data-link>
+            <span class="pulse-icon">⚡</span> PARIVARTAN
+          </a>
+          <nav class="nav-desktop mobile-hide">
+            <a href="/" class="nav-item" data-link>Feed</a>
+            <a href="/map" class="nav-item" data-link>Map</a>
+            <a href="/report" class="nav-item btn btn-primary" style="padding: 6px 14px;" data-link>+ Report</a>
+            <a href="/dashboard" class="nav-item" data-link>Stats</a>
+            <a href="/leaderboard" class="nav-item" data-link>Leaderboard</a>
+            <a href="/admin" class="nav-item" data-link>Officer Portal</a>
+            <span id="auth-status-container">
+              <a href="/auth" class="nav-item btn" style="padding: 6px 14px;" data-link>Sign In</a>
+            </span>
+          </nav>
+        </div>
+      </header>
+
+      <!-- Main Render Container -->
+      <main id="app" class="animate-fade-in"></main>
+
+      <!-- Mobile Navigation Bar (Fixed Bottom, Visible on Mobile < 768px) -->
+      <nav class="mobile-nav-bar">
+        <a href="/" class="mobile-nav-item" data-link>
+          <i data-lucide="home"></i>
+          <span>Feed</span>
+        </a>
+        <a href="/map" class="mobile-nav-item" data-link>
+          <i data-lucide="map"></i>
+          <span>Map</span>
+        </a>
+        <a href="/report" class="mobile-nav-item report-btn" data-link>
+          <i data-lucide="plus" style="stroke: #0A0A0A; stroke-width: 2px;"></i>
+        </a>
+        <a href="/dashboard" class="mobile-nav-item" data-link>
+          <i data-lucide="bar-chart-2"></i>
+          <span>Stats</span>
+        </a>
+        <a href="/profile" class="mobile-nav-item" data-link>
+          <i data-lucide="user"></i>
+          <span>Profile</span>
+        </a>
+      </nav>
+
+    </div>
+
+    <!-- Service Worker Registration -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(reg => console.log('ServiceWorker registered:', reg.scope))
+            .catch(err => console.error('ServiceWorker registration failed:', err));
+        });
+      }
+    </script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "civicpulse-prod",
+    "staging": "parivartan-civic-app"
+  },
+  "targets": {},
+  "etags": {}
+}
